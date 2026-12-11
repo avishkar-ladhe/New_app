@@ -1,0 +1,14 @@
+entities:
+  - key: avishkar_ladhe
+    name: Avishkar
+    teams:
+      - key: cdp
+        name: CDP
+      - key: pdp
+        name: PDP
+      
+  - key: avya
+    name: AVYA
+    teams:
+      - key: hdp
+        name: HDP
